@@ -169,3 +169,23 @@ button:focus-visible, canvas:focus-visible { outline: 2px solid #e5c58e; outline
   body { padding: 10px; }
   .game-wrapper { box-shadow: 0 12px 35px rgba(0,0,0,.65); }
 }
+
+
+/* Workshop interface details: engraved panels and tactile keycaps */
+.controls > div {
+  flex: 1 1 260px;
+  padding: 13px 15px;
+  border: 1px solid rgba(214,173,112,.2);
+  border-left: 3px solid rgba(214,173,112,.72);
+  background: linear-gradient(110deg,rgba(74,49,30,.25),rgba(15,18,16,.18));
+  transition: background .2s ease,border-color .2s ease,transform .2s ease;
+}
+.controls > div:hover {
+  background: linear-gradient(110deg,rgba(103,68,39,.34),rgba(15,18,16,.24));
+  border-color: rgba(214,173,112,.48);
+  transform: translateY(-2px);
+}
+.control-title { display:block; padding-bottom:7px; border-bottom:1px solid rgba(214,173,112,.16); }
+kbd { display:inline-block; min-width:25px; text-align:center; border-radius:3px; }
+footer { line-height:1.8; }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
