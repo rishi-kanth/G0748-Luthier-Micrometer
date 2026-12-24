@@ -298,3 +298,7 @@ canvas:hover { border-color: rgba(240,214,165,.9); }
 
 /* Refinement 08: Improve control panel depth */
 .controls > div { box-shadow: inset 0 1px rgba(255,255,255,.035), 0 5px 16px rgba(0,0,0,.12); }
+
+
+/* Refinement 09: Add tactile control panel accent */
+.controls > div::selection { background: rgba(214,173,112,.3); }
