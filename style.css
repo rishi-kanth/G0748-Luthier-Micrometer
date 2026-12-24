@@ -338,3 +338,7 @@ header > div:first-child { min-width: 0; }
 
 /* Refinement 18: Improve wide-screen canvas framing */
 @media (min-width: 1200px) { .game-wrapper { padding: 26px; } }
+
+
+/* Refinement 19: Add print-friendly game shell */
+@media print { body { background: #fff; color: #111; padding: 0; } .game-wrapper { box-shadow: none; border: 1px solid #777; } }
