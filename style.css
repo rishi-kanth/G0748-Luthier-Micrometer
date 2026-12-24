@@ -286,3 +286,7 @@ h1 { text-wrap: balance; }
 
 /* Refinement 05: Add status indicator glow */
 .header-status { box-shadow: 0 0 16px rgba(179,75,62,.08), inset 0 1px rgba(255,255,255,.04); }
+
+
+/* Refinement 06: Refine canvas rendering */
+canvas { image-rendering: auto; }
