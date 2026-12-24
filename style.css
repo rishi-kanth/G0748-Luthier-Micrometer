@@ -318,3 +318,7 @@ footer { max-width: 820px; margin-inline: auto; }
 
 /* Refinement 13: Add consistent focus treatment */
 :focus-visible { scroll-margin: 18px; }
+
+
+/* Refinement 14: Polish button active state */
+button:active { filter: brightness(.92); transform: translateY(1px); }
