@@ -326,3 +326,7 @@ button:active { filter: brightness(.92); transform: translateY(1px); }
 
 /* Refinement 15: Improve button focus contrast */
 button:focus-visible { box-shadow: 0 0 0 4px rgba(214,173,112,.16); }
+
+
+/* Refinement 16: Prevent narrow layout overflow */
+header > div:first-child { min-width: 0; }
