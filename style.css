@@ -267,3 +267,6 @@ canvas:focus-visible {
         animation: none !important;
     }
 }
+
+/* Refinement 01: Refine global text rendering */
+html { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
