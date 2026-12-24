@@ -282,3 +282,7 @@ body { background-attachment: fixed; }
 
 /* Refinement 04: Improve header title rhythm */
 h1 { text-wrap: balance; }
+
+
+/* Refinement 05: Add status indicator glow */
+.header-status { box-shadow: 0 0 16px rgba(179,75,62,.08), inset 0 1px rgba(255,255,255,.04); }
