@@ -302,3 +302,7 @@ canvas:hover { border-color: rgba(240,214,165,.9); }
 
 /* Refinement 09: Add tactile control panel accent */
 .controls > div::selection { background: rgba(214,173,112,.3); }
+
+
+/* Refinement 10: Refine keycap typography */
+kbd { letter-spacing: .3px; vertical-align: 1px; }
