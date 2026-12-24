@@ -306,3 +306,7 @@ canvas:hover { border-color: rgba(240,214,165,.9); }
 
 /* Refinement 10: Refine keycap typography */
 kbd { letter-spacing: .3px; vertical-align: 1px; }
+
+
+/* Refinement 11: Add keycap hover feedback */
+kbd:hover { border-color: var(--brass-light); color: #fff1d7; }
