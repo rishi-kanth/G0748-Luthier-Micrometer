@@ -314,3 +314,7 @@ kbd:hover { border-color: var(--brass-light); color: #fff1d7; }
 
 /* Refinement 12: Improve footer readability */
 footer { max-width: 820px; margin-inline: auto; }
+
+
+/* Refinement 13: Add consistent focus treatment */
+:focus-visible { scroll-margin: 18px; }
