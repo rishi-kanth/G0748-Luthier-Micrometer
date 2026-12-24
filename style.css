@@ -274,3 +274,7 @@ html { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; 
 
 /* Refinement 02: Add a warm page vignette */
 body { background-attachment: fixed; }
+
+
+/* Refinement 03: Polish wrapper edge highlights */
+.game-wrapper { outline: 1px solid rgba(240,214,165,.06); outline-offset: -7px; }
