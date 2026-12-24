@@ -290,3 +290,7 @@ h1 { text-wrap: balance; }
 
 /* Refinement 06: Refine canvas rendering */
 canvas { image-rendering: auto; }
+
+
+/* Refinement 07: Add canvas hover emphasis */
+canvas:hover { border-color: rgba(240,214,165,.9); }
