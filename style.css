@@ -278,3 +278,7 @@ body { background-attachment: fixed; }
 
 /* Refinement 03: Polish wrapper edge highlights */
 .game-wrapper { outline: 1px solid rgba(240,214,165,.06); outline-offset: -7px; }
+
+
+/* Refinement 04: Improve header title rhythm */
+h1 { text-wrap: balance; }
