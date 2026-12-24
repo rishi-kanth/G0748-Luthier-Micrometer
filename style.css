@@ -330,3 +330,7 @@ button:focus-visible { box-shadow: 0 0 0 4px rgba(214,173,112,.16); }
 
 /* Refinement 16: Prevent narrow layout overflow */
 header > div:first-child { min-width: 0; }
+
+
+/* Refinement 17: Tune tablet spacing */
+@media (min-width: 601px) and (max-width: 850px) { body { padding: 18px; } .game-wrapper { padding: 18px; } }
